@@ -1,0 +1,66 @@
+# Roaming (optional country slot) and outage reporting (area + contact slots).
+- name: roaming with country in the question
+  turns:
+    - user: roaming rates in Turkey
+      intent: roaming_info
+      awaiting: null
+      says: ["Turkey", "4.00 JOD"]
+
+- name: roaming country asked for, city alias resolved
+  turns:
+    - user: I am travelling abroad
+      awaiting: country
+    - user: Dubai
+      says: ["UAE", "3.00 JOD"]
+
+- name: unknown destination is re-asked once
+  turns:
+    - user: roaming charges
+      awaiting: country
+    - user: Japan
+      awaiting: country
+      says: ["don't have rates"]
+    - user: Qatar
+      awaiting: null
+      says: ["Qatar"]
+
+- name: Arabic roaming with preposition prefix on the country
+  turns:
+    - user: مسافر بدي افعل التجوال
+      awaiting: country
+      language: ar
+    - user: بالسعودية
+      says: ["السعودية"]
+
+- name: outage ticket with a typed contact number (never echoed)
+  turns:
+    - user: my internet is not working
+      intent: report_outage
+      awaiting: area
+    - user: Abdoun
+      awaiting: contact
+    - user: call me on 0700 000 009
+      ticket: true
+      says: ["ending in 09"]
+      never_says: ["0700 000 009", "0700000009"]
+
+- name: outage ticket using the signed-in line
+  turns:
+    - user: no signal
+      awaiting: area
+    - user: Jabal Amman
+      awaiting: contact
+    - user: this number
+      ticket: true
+      says: ["ending in 01"]
+
+- name: Arabic outage report
+  turns:
+    - user: النت مقطوع
+      awaiting: area
+      language: ar
+    - user: الصويفية
+      awaiting: contact
+    - user: نفس الرقم
+      ticket: true
+      says: ["التذكرة"]

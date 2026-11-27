@@ -1,0 +1,30 @@
+{
+  "recorded": {
+    "date": "2026-11-27",
+    "eval_set_size": 133,
+    "accuracy": 0.8496,
+    "macro_f1": 0.8482,
+    "in_scope_accuracy": 0.8818,
+    "oos_recall": 0.6957,
+    "false_reject_rate": 0.0545,
+    "note": "First real run. Floors below are these values minus a tolerance of about 5 percentage points."
+  },
+  "min": {
+    "accuracy": 0.80,
+    "macro_f1": 0.80,
+    "in_scope_accuracy": 0.85,
+    "oos_recall": 0.65,
+    "intent_recall": 0.60,
+    "category_accuracy": {
+      "paraphrase": 0.72,
+      "typo": 0.90,
+      "arabic": 0.85,
+      "arabizi": 0.75,
+      "code_switch": 0.90,
+      "out_of_scope": 0.75
+    }
+  },
+  "max": {
+    "false_reject_rate": 0.08
+  }
+}

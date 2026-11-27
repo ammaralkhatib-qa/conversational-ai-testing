@@ -1,0 +1,3 @@
+# Optional: only needed for the LLM-as-judge layer (python -m evaluation.llm_judge with ANTHROPIC_API_KEY set).
+-r requirements.txt
+anthropic

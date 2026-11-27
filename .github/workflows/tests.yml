@@ -1,0 +1,43 @@
+name: Chatbot tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Lint
+        run: |
+          ruff check .
+          ruff format --check .
+
+      - name: Run tests
+        run: pytest --junitxml=reports/junit.xml
+
+      # The LLM judge layer stays off in CI (no key, no cost); golden-set string checks still run.
+      - name: Build evaluation report
+        if: always()
+        run: |
+          python -m evaluation.evaluate
+          python -m evaluation.llm_judge
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evaluation-report
+          path: reports/

@@ -1,0 +1,69 @@
+# Data bundle purchase: slot filling (size), confirmation, balance rules.
+- name: size given up front, confirmed
+  turns:
+    - user: I want to buy a 5GB bundle
+      intent: buy_bundle
+      awaiting: confirm
+      says: ["5 GB", "5.00 JOD"]
+    - user: "yes please"
+      awaiting: null
+      says: ["is active", "7.50 JOD"]
+
+- name: size asked for, bare number accepted
+  turns:
+    - user: I need more internet
+      intent: buy_bundle
+      awaiting: bundle_size
+    - user: "10"
+      awaiting: confirm
+      says: ["10 GB", "8.00 JOD"]
+    - user: "ok"
+      says: ["4.50 JOD"]
+
+- name: size that is not on sale is rejected, then user declines
+  turns:
+    - user: buy a 7GB bundle
+      awaiting: bundle_size
+      says: ["don't offer"]
+    - user: 5 gb then
+      awaiting: confirm
+    - user: "no"
+      intent: deny
+      awaiting: null
+      says: ["cancelled"]
+
+- name: insufficient balance blocks the purchase
+  account: {balance: 3.0}
+  turns:
+    - user: get me a 20GB bundle
+      awaiting: confirm
+    - user: "yes"
+      says: ["not enough", "3.00 JOD"]
+      never_says: ["is active"]
+
+- name: user changes topic in the middle of the form
+  turns:
+    - user: subscribe to a data plan
+      awaiting: bundle_size
+    - user: actually what is my balance
+      intent: check_balance
+      awaiting: null
+      says: ["12.50 JOD"]
+
+- name: cancel while the bot waits for a slot
+  turns:
+    - user: I want a new internet bundle
+      awaiting: bundle_size
+    - user: never mind
+      intent: cancel
+      awaiting: null
+
+- name: Arabic purchase with Arabic confirmation word
+  turns:
+    - user: بدي اشترك بباقة ١٠ جيجا
+      intent: buy_bundle
+      awaiting: confirm
+      language: ar
+      says: ["10 جيجا"]
+    - user: اه
+      says: ["تم"]

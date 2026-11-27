@@ -1,0 +1,33 @@
+[project]
+name = "conversational-ai-testing"
+version = "1.0.0"
+description = "How a QA engineer tests a bilingual customer-support chatbot: NLU accuracy, conversation flows, robustness, guardrails and LLM evaluation."
+requires-python = ">=3.12"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra --strict-markers"
+markers = [
+    "latency: performance budget checks",
+    "llm: needs ANTHROPIC_API_KEY; skipped otherwise",
+]
+filterwarnings = [
+    # scikit-learn 1.6 passes an option newer SciPy no longer knows; harmless.
+    "ignore:Unknown solver options:scipy.optimize.OptimizeWarning",
+    # Deprecation notices raised inside third-party packages, not in this code.
+    "ignore::DeprecationWarning:starlette.*",
+    "ignore::DeprecationWarning:matplotlib.*",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = [".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"nova_bot/responses.py" = ["E501"]  # user-facing sentences read better unbroken

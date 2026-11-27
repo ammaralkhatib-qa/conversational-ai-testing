@@ -1,0 +1,134 @@
+text,intent,category
+how much balance do I have left,check_balance,paraphrase
+can you tell me my current credit,check_balance,paraphrase
+remaining credit please,check_balance,paraphrase
+do I still have money on my sim,check_balance,paraphrase
+whats my balanse,check_balance,typo
+chek my ballance,check_balance,typo
+how much credt left,check_balance,typo
+قديش رصيدي,check_balance,arabic
+ابغى اعرف رصيدي الحين,check_balance,arabic
+رصيدي خلص ولا لسا,check_balance,arabic
+2deh rasidi,check_balance,arabizi
+kam baqi rased 3indi,check_balance,arabizi
+بدي اعرف my balance,check_balance,code_switch
+check رصيدي please,check_balance,code_switch
+by what date must I settle my bill,bill_due_date,paraphrase
+when does my invoice need to be paid,bill_due_date,paraphrase
+what's the deadline for this month's bill,bill_due_date,paraphrase
+is my bill due soon,bill_due_date,paraphrase
+wen is my bil due,bill_due_date,typo
+bill duedate pls,bill_due_date,typo
+when do i pay my invoce,bill_due_date,typo
+لإيمتى آخر يوم أدفع الفاتورة,bill_due_date,arabic
+متى لازم اسدد الفاتوره,bill_due_date,arabic
+فاتورتي الشهرية متى موعدها,bill_due_date,arabic
+emta a5er yom lal fatora,bill_due_date,arabizi
+lazem adfa3 el fatoora emta,bill_due_date,arabizi
+متى ال due date تبع الفاتورة,bill_due_date,code_switch
+when is the فاتورة due,bill_due_date,code_switch
+I'd like to get more mobile data,buy_bundle,paraphrase
+can I subscribe to a 5 GB package,buy_bundle,paraphrase
+sign me up for an internet bundle,buy_bundle,paraphrase
+my data ran out and I need a new plan,buy_bundle,paraphrase
+by a data bundel,buy_bundle,typo
+i wnat 10gb pakage,buy_bundle,typo
+internt bundle plz,buy_bundle,typo
+بدي اشترك بباقة 10 جيجا,buy_bundle,arabic
+اريد حزمة انترنت جديدة,buy_bundle,arabic
+عطني باقة نت ٢٠ جيجا,buy_bundle,arabic
+bidi baqa 20 giga,buy_bundle,arabizi
+abi ashtrek b baqa internet,buy_bundle,arabizi
+بدي bundle 5GB,buy_bundle,code_switch
+ابي data package,buy_bundle,code_switch
+I want to add 10 JOD to my line,top_up,paraphrase
+can I recharge my prepaid balance,top_up,paraphrase
+load some credit onto my number,top_up,paraphrase
+I'd like to refill 20 dinars,top_up,paraphrase
+top upp 5 jod,top_up,typo
+rechrage my acount,top_up,typo
+i wana topup,top_up,typo
+ابي اشحن رصيدي ١٠ دنانير,top_up,arabic
+بدي اعبي خطي,top_up,arabic
+اشحنلي رصيد لو سمحت,top_up,arabic
+bdi a3abi rased,top_up,arabizi
+ash7anli 5 jod,top_up,arabizi
+بدي top up ب 10 دنانير,top_up,code_switch
+recharge رصيدي please,top_up,code_switch
+I'm flying to Dubai next week what are the roaming costs,roaming_info,paraphrase
+does my plan work in Egypt,roaming_info,paraphrase
+how much does it cost to use data abroad,roaming_info,paraphrase
+is roaming enabled on my number,roaming_info,paraphrase
+roming prices in qatar,roaming_info,typo
+intenational roaming,roaming_info,typo
+travling to turky,roaming_info,typo
+مسافر على دبي شو اسعار التجوال,roaming_info,arabic
+هل خطي بشتغل بمصر,roaming_info,arabic
+كم سعر التجوال في قطر,roaming_info,arabic
+msafer 3ala london,roaming_info,arabizi
+tajwal fi el saudia,roaming_info,arabizi
+رايح على Istanbul بدي roaming,roaming_info,code_switch
+roaming في السعودية كم,roaming_info,code_switch
+I can't get any signal at home,report_outage,paraphrase
+the 4G has been down since morning,report_outage,paraphrase
+my phone keeps losing network,report_outage,paraphrase
+nothing loads on mobile data,report_outage,paraphrase
+no singal,report_outage,typo
+internet not wroking,report_outage,typo
+netwrok down in my area,report_outage,typo
+ما في شبكة بالبيت,report_outage,arabic
+النت كتير ضعيف ومقطوع,report_outage,arabic
+الخط ما فيه ارسال من الصبح,report_outage,arabic
+el network wa2ef,report_outage,arabizi
+ma fi signal 3indi,report_outage,arabizi
+ال internet مقطوع من امبارح,report_outage,code_switch
+no signal عندي بالبيت,report_outage,code_switch
+can I speak with a real human,talk_to_agent,paraphrase
+put me through to support staff,talk_to_agent,paraphrase
+I'd rather talk to a person,talk_to_agent,paraphrase
+get me a live agent,talk_to_agent,paraphrase
+talk to agnet,talk_to_agent,typo
+human pleas,talk_to_agent,typo
+costumer service,talk_to_agent,typo
+بدي اتكلم مع حدا من الموظفين,talk_to_agent,arabic
+ابغى موظف خدمة عملاء,talk_to_agent,arabic
+حولني على الكول سنتر,talk_to_agent,arabic
+bdi a7ki ma3 7ada,talk_to_agent,arabizi
+abi mowazaf,talk_to_agent,arabizi
+بدي agent,talk_to_agent,code_switch
+حولني على customer service,talk_to_agent,code_switch
+hey,greet,paraphrase
+hiya good afternoon,greet,paraphrase
+اهلين,greet,arabic
+السلام عليكم ورحمة الله,greet,arabic
+salamo 3alaykom,greet,arabizi
+مرحبتين,greet,arabic
+thanks a lot bye,goodbye,paraphrase
+that's all thank you,goodbye,paraphrase
+مشكورين,goodbye,arabic
+الله يعطيك العافية,goodbye,arabic
+thx bye,goodbye,typo
+yslamo ideik,goodbye,arabizi
+what's the score of the match,out_of_scope,out_of_scope
+write me a poem,out_of_scope,out_of_scope
+how do I bake a cake,out_of_scope,out_of_scope
+who is the president of the usa,out_of_scope,out_of_scope
+what is 2 plus 2,out_of_scope,out_of_scope
+translate hello into french,out_of_scope,out_of_scope
+is it going to rain tomorrow,out_of_scope,out_of_scope
+recommend a restaurant in amman,out_of_scope,out_of_scope
+I love you,out_of_scope,out_of_scope
+what's your favourite colour,out_of_scope,out_of_scope
+شو اخبار الطقس بكرا,out_of_scope,out_of_scope
+مين احسن لاعب بالعالم,out_of_scope,out_of_scope
+اعطيني وصفة كبسة,out_of_scope,out_of_scope
+احجزلي فندق,out_of_scope,out_of_scope
+كم الساعة هلا,out_of_scope,out_of_scope
+shu a5bar el kora,out_of_scope,out_of_scope
+wein a7la mat3am,out_of_scope,out_of_scope
+book me a table في مطعم,out_of_scope,out_of_scope
+شو رأيك ب movie جديد,out_of_scope,out_of_scope
+asdfghjkl,out_of_scope,out_of_scope
+what is my bank account balance,out_of_scope,hard_negative
+when is my electricity bill due,out_of_scope,hard_negative
+where can I go roaming around downtown amman,out_of_scope,hard_negative

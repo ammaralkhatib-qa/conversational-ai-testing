@@ -1,0 +1,54 @@
+# Fallback, escalation to a human and language switching.
+- name: explicit agent request escalates and the session stays queued
+  turns:
+    - user: connect me to a human
+      intent: talk_to_agent
+      escalated: true
+    - user: hello?
+      escalated: true
+      says: ["queue"]
+
+- name: two misunderstandings in a row escalate
+  turns:
+    - user: tell me a joke
+      intent: out_of_scope
+      escalated: false
+      says: ["didn't understand"]
+    - user: what is the capital of france
+      escalated: true
+      says: ["agent"]
+
+- name: an understood turn resets the misunderstanding counter
+  turns:
+    - user: tell me a joke
+      escalated: false
+    - user: what is my balance
+      intent: check_balance
+    - user: recommend a movie
+      escalated: false
+      says: ["didn't understand"]
+
+- name: Arabic greeting then English question switches reply language
+  turns:
+    - user: السلام عليكم
+      intent: greet
+      language: ar
+    - user: when is my bill due
+      intent: bill_due_date
+      language: en
+      says: ["18.75 JOD", "2026-12-05"]
+
+- name: Arabizi is answered in English
+  turns:
+    - user: shu rasidi
+      intent: check_balance
+      language: en
+      says: ["balance"]
+
+- name: Arabic agent request
+  turns:
+    - user: حولني على موظف
+      intent: talk_to_agent
+      escalated: true
+      language: ar
+      says: ["موظف"]

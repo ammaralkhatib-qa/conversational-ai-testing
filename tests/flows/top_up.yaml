@@ -1,0 +1,49 @@
+# Top-up: amount slot with boundary values (valid range 1..50 whole JOD).
+- name: amount in the first message
+  turns:
+    - user: top up 10 JOD
+      intent: top_up
+      awaiting: confirm
+    - user: "yes"
+      awaiting: null
+      says: ["22.50 JOD"]
+
+- name: lower and upper boundaries via the amount prompt
+  turns:
+    - user: recharge my line
+      awaiting: amount
+    - user: "0"
+      awaiting: amount
+      says: ["from 1 to 50"]
+    - user: "50"
+      awaiting: confirm
+    - user: "confirm"
+      says: ["62.50 JOD"]
+
+- name: amount of 1 JOD is accepted
+  turns:
+    - user: I want to top up
+      awaiting: amount
+    - user: 1 dinar
+      awaiting: confirm
+
+- name: two invalid amounts in a row escalate to an agent
+  turns:
+    - user: add credit to my account
+      awaiting: amount
+    - user: "51"
+      escalated: false
+      says: ["from 1 to 50"]
+    - user: "2.5"
+      escalated: true
+      says: ["agent"]
+
+- name: unclear yes/no answer is re-asked
+  turns:
+    - user: top up 5 jod
+      awaiting: confirm
+    - user: hmm maybe
+      awaiting: confirm
+      says: ["yes or no"]
+    - user: "yes"
+      says: ["17.50 JOD"]

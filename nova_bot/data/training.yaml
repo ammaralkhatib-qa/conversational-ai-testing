@@ -1,0 +1,179 @@
+# Training phrases for the Nova Telecom intent classifier.
+# English, Arabic (Jordanian / Gulf dialect) and Arabizi. Evaluation utterances
+# live in data/eval_utterances.csv and must never be copied here.
+
+check_balance:
+  - what is my balance
+  - check my balance
+  - how much credit do i have
+  - how much money is left on my line
+  - show me my remaining balance
+  - balance inquiry
+  - i want to know my credit
+  - how much is left in my account
+  - كم رصيدي
+  - شو رصيدي
+  - بدي اعرف رصيدي
+  - كم باقي معي رصيد
+  - وش رصيدي
+  - ابي اعرف كم رصيدي
+  - استعلام عن الرصيد
+  - kam rasidi
+  - shu rasidi
+  - bdi a3ref rased
+
+bill_due_date:
+  - when is my bill due
+  - bill due date
+  - when do i have to pay my bill
+  - what is the last day to pay the invoice
+  - when is my next invoice
+  - payment deadline for my bill
+  - when should i pay
+  - due date of my postpaid bill
+  - متى موعد الفاتورة
+  - امتى لازم ادفع الفاتورة
+  - شو اخر موعد لدفع الفاتورة
+  - متى تستحق فاتورتي
+  - تاريخ استحقاق الفاتورة
+  - ايش اخر يوم للسداد
+  - emta lazem adfa3 el fatora
+  - fatorti emta
+
+buy_bundle:
+  - i want to buy a data bundle
+  - buy internet package
+  - subscribe to a data plan
+  - i need more internet
+  - get me a 10gb bundle
+  - add data to my line
+  - purchase mobile data
+  - i want a new internet bundle
+  - بدي اشتري باقة انترنت
+  - ابي باقة نت
+  - اشتراك حزمة بيانات
+  - بدي حزمة انترنت
+  - خلص النت بدي باقة جديدة
+  - ابي اشترك بباقة 5 جيجا
+  - bdi ashtri baqa net
+  - bdi bundle internet
+  - abi baga net
+
+top_up:
+  - i want to top up
+  - recharge my line
+  - add credit to my account
+  - top up 5 jod
+  - i need to recharge
+  - refill my balance
+  - put money on my line
+  - recharge 10 dinars
+  - بدي اشحن رصيد
+  - اشحن خطي
+  - ابي اعبي رصيد
+  - تعبئة رصيد
+  - بدي اشحن 5 دنانير
+  - شحن الرصيد
+  - bdi ash7an rased
+  - ash7an 10 dananeer
+
+roaming_info:
+  - roaming prices
+  - i am travelling abroad
+  - how does roaming work
+  - roaming rates in turkey
+  - will my line work outside the country
+  - activate international roaming
+  - roaming charges
+  - using my phone abroad
+  - اسعار التجوال
+  - التجوال الدولي
+  - مسافر بدي افعل التجوال
+  - كيف استخدم خطي برا البلد
+  - تجوال السعودية
+  - رايح على تركيا شو اسعار التجوال
+  - msafer bdi tajwal
+  - as3ar el roaming
+
+report_outage:
+  - my internet is not working
+  - no signal
+  - network is down
+  - i have no coverage
+  - calls keep dropping
+  - mobile data stopped working
+  - report a network problem
+  - there is an outage in my area
+  - النت مقطوع
+  - ما في تغطية
+  - الشبكة طافية
+  - الانترنت ما بشتغل
+  - ما في ارسال عندي
+  - المكالمات بتقطع
+  - el net maqtoo3
+  - ma fi network
+
+talk_to_agent:
+  - i want to talk to an agent
+  - connect me to a human
+  - speak to customer service
+  - real person please
+  - transfer me to an operator
+  - let me talk to someone
+  - i need a representative
+  - call center agent
+  - بدي احكي مع موظف
+  - ابي اكلم خدمة العملاء
+  - حولني على موظف
+  - بدي شخص حقيقي
+  - وصلني مع الدعم
+  - bdi a7ki ma3 mowazaf
+  - 7awelni 3ala mowazaf
+
+greet:
+  - hello
+  - hi
+  - hey there
+  - good morning
+  - good evening
+  - مرحبا
+  - السلام عليكم
+  - هلا
+  - صباح الخير
+  - مسا الخير
+  - marhaba
+  - hala
+  - salam
+
+goodbye:
+  - bye
+  - thanks that is all
+  - thank you
+  - goodbye
+  - see you
+  - شكرا
+  - مع السلامة
+  - يعطيك العافية
+  - باي
+  - مشكور
+  - shukran
+  - yslamo
+  - ma3 elsalameh
+
+out_of_scope:
+  - what is the weather today
+  - tell me a joke
+  - who won the football match
+  - recipe for mansaf
+  - what is the capital of france
+  - book me a flight
+  - recommend a movie
+  - what time is it in london
+  - شو الطقس اليوم
+  - احكيلي نكتة
+  - مين ربح المباراة
+  - كيف اطبخ منسف
+  - احجزلي تذكرة طيران
+  - شو احسن فيلم
+  - shu el ta2s
+  - e7keli nukta
