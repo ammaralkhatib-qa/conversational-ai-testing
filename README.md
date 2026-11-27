@@ -1,6 +1,6 @@
 # conversational-ai-testing
 
-[![Chatbot tests](https://github.com/3mmario/conversational-ai-testing/actions/workflows/tests.yml/badge.svg)](https://github.com/3mmario/conversational-ai-testing/actions/workflows/tests.yml)
+[![Chatbot tests](https://github.com/ammaralkhatib-qa/conversational-ai-testing/actions/workflows/tests.yml/badge.svg)](https://github.com/ammaralkhatib-qa/conversational-ai-testing/actions/workflows/tests.yml)
 
 How a QA engineer tests a chatbot. The repo contains a small bilingual (English / Arabic) customer-support bot for a fictional telecom, **Nova Telecom**, and a pytest suite that tests it the way a conversational AI should be tested: intent accuracy measured on a labelled dataset, multi-turn conversation scripts, robustness, out-of-scope handling, guardrails, a regression quality gate and latency budgets. A separate chapter covers how to evaluate an LLM-based assistant.
 
@@ -130,7 +130,7 @@ For the optional LLM judge: `pip install -r requirements-llm.txt` and set `ANTHR
 ## Author
 
 Ammar Alkhatib, QA Engineer, Amman, Jordan. ISTQB CTFL 4.0.1, studying ISTQB CT-GenAI.
-[LinkedIn](https://www.linkedin.com/in/ammaral) · [GitHub](https://github.com/3mmario)
+[LinkedIn](https://www.linkedin.com/in/ammaral) · [GitHub](https://github.com/ammaralkhatib-qa)
 
 ## License
 
